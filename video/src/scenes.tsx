@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+// No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 import React from "react";
 import { AbsoluteFill, Img, interpolate, OffthreadVideo, staticFile, useCurrentFrame } from "remotion";
 import stats from "../public/data/stats.json";

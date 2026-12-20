@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Build the plan-reading dataset (runs on the Mac; needs the CivilPlan engine).
 
     cd training && ../engine/.venv/bin/python make_dataset.py --houses 500 --workers 4

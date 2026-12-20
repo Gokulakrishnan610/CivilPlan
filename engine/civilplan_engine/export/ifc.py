@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """CBR → IFC4 (BIM handoff) with IfcOpenShell.
 
 Project › Site › Building › one IfcBuildingStorey per floor, holding IfcWall (extruded, with

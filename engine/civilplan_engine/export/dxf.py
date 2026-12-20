@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """CBR → DXF with proper AIA-style layers, so the model goes back into AutoCAD cleanly.
 
 Layers: A-WALL (wall faces, cut at openings), A-DOOR (door blocks: leaf + swing arc),

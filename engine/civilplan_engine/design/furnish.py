@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Rule-based auto-furnish.
 
 For each room: work out its usable floor (inside the walls), mark what must stay

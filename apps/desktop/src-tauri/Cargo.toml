@@ -3,6 +3,8 @@ name = "civilplan-desktop"
 version = "0.1.0"
 description = "CivilPlan desktop app"
 edition = "2021"
+license-file = "../../../LICENSE"
+publish = false
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }

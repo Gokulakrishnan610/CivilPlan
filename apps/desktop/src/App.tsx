@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+// No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 import { useEffect } from "react";
 import { Home } from "./components/Home";
 import { Workspace } from "./components/Workspace";

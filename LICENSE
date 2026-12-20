@@ -1,0 +1,72 @@
+CivilPlan — Proprietary Software License
+Copyright (c) 2026 Gokulakrishnan. All rights reserved.
+
+This repository, including all source code, object code, models, training
+data and scripts, user interface designs, documentation, images, renders,
+screen recordings, videos, music and other files (together, the "Software"),
+is the confidential and proprietary property of Gokulakrishnan (the "Owner").
+
+1. NO LICENSE GRANTED
+   The Software is made visible for viewing only. No licence or right of any
+   kind, express or implied, is granted to anyone except the Owner. Public
+   visibility of this repository does not make the Software open source and
+   does not grant any permission.
+
+2. PROHIBITED ACTIONS
+   Without the Owner's prior written permission, you may not, in whole or in
+   part, directly or indirectly:
+   (a) copy, clone, fork, download, mirror, archive or store the Software,
+       except the temporary copy your web browser makes to display it;
+   (b) modify, translate, adapt, port or create derivative works of it;
+   (c) reverse engineer, decompile, disassemble or otherwise try to derive
+       its source code, algorithms, model weights, data formats, file
+       formats, design or architecture;
+   (d) re-implement, rewrite, paraphrase or reproduce its code, features,
+       structure, user interface or behaviour, including "clean-room" or
+       "inspired by" rewrites made with knowledge of the Software;
+   (e) distribute, publish, sell, sublicense, rent, lend, host or otherwise
+       make it available to anyone;
+   (f) use it in any product, service, research or commercial activity;
+   (g) remove or change any copyright, licence or proprietary notice.
+
+3. ARTIFICIAL INTELLIGENCE AND AUTOMATED SYSTEMS
+   Without the Owner's prior written permission, no person or organisation
+   may use the Software, or allow it to be used:
+   (a) to train, fine-tune, evaluate, benchmark, distil or otherwise improve
+       any machine learning model, large language model or AI system;
+   (b) as input, context, retrieval data or a reference for any AI model,
+       AI coding assistant or AI agent that reads, summarises, explains,
+       copies, translates, re-implements or reproduces any part of it;
+   (c) in any dataset, corpus, index or embedding store;
+   (d) for scraping, crawling or bulk download by any automated means.
+   These restrictions apply to the operators of AI systems and to every
+   person who directs an AI system to read or reproduce the Software.
+
+4. AUTHORISED USE
+   Only the Owner, and people the Owner has authorised in writing, may use,
+   modify or build the Software. An AI assistant may work on the Software
+   only when the Owner, or a person the Owner has authorised, is operating
+   it on the Owner's own copy. See AI_POLICY.md.
+
+5. CONFIDENTIALITY
+   The Software contains trade secrets and confidential information of the
+   Owner. You must not disclose it to any third party.
+
+6. TERMINATION AND ENFORCEMENT
+   Any use that breaks this licence is unauthorised and may infringe the
+   Owner's copyright and other rights under the Copyright Act, 1957 (India),
+   the Information Technology Act, 2000 (India) and the laws of other
+   countries. The Owner may seek injunctions, damages and any other remedy
+   available by law. Any copy made in breach of this licence must be
+   destroyed immediately.
+
+7. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE OWNER
+   IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM IT.
+
+8. THIRD-PARTY COMPONENTS
+   Third-party libraries and assets used by the Software remain under their
+   own licences. This licence covers only the Owner's work.
+
+For permission requests, contact the Owner through
+https://github.com/Gokulakrishnan610

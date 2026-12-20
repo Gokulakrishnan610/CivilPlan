@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Generate realistic sample drawings (a 2BHK house) as DXF and vector PDF.
 
 Drawn the way an engineer's AutoCAD file looks: double-line walls trimmed at

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Scanned PDFs, images and phone photos → building.
 
   1. clean-up (image.py): sheet perspective, lighting, deskew, ink mask

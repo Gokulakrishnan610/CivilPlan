@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+// No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 import type { Building, Opening, Point, Stair, Wall } from "./types";
 
 export const sub = (a: Point, b: Point): Point => [a[0] - b[0], a[1] - b[1]];

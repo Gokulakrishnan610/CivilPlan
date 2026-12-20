@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Load images and scanned PDFs, then clean them up for reading.
 
 Steps: load → (photo) find the sheet and undo the perspective → deskew to the plan's

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """What a photographer would find that a floor plan doesn't show: skirting, false ceilings with cove light,
 downlights, curtains, rugs, wall art, the street and the neighbours.
 

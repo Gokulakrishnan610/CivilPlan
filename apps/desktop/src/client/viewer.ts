@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+// No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 // Offline viewer embedded in the client package (index.html). Built into a single
 // IIFE by `npm run build:client-viewer` and inlined by engine/render/package.py.
 // No network: the GLB arrives base64-encoded in <script id="cp-data">.

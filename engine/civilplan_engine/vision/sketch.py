@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Freehand pencil sketches: one wobbly stroke per wall, gaps for doors, ticks for windows.
 
 Strokes are thinned to centrelines, simplified, snapped to the axes when nearly straight,

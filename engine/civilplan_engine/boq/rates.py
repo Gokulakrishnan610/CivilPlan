@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Rate packs: one rate per BOQ item code, in rupees per unit.
 
 The bundled "sample" pack is illustrative only: rough 2026 market figures to try the estimate.

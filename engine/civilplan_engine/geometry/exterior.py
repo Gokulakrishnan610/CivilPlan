@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """The outside of the house: facade presets (roof, parapet, sunshades, pillars, plinth) and the
 plot around it (compound wall, gate, drive, lawn, trees, road).
 

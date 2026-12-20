@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """The design assistant: plain-language requests → a previewed list of edits → applied as one undo step.
 
     "make the kitchen bigger"  "swap bedroom 2 and the study"  "add a pooja room"

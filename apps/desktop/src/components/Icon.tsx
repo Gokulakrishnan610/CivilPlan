@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+// No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 // Small inline icon set (stroke icons, 20px grid) so the app has no icon dependency.
 const PATHS: Record<string, string> = {
   select: "M5 3l11 6.5-5 1.5-2 5z",

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Writes public/music.wav: an original, calm lo-fi loop for the Rova videos (no samples, no licence needed).
 
 Cmaj7 – Am7 – Fmaj7 – G6 at 88 BPM: a soft pad, a round bass, gentle drums from bar 3 and a quiet

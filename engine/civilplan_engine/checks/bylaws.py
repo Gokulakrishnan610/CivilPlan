@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Building-rule checklist: plot rules (setbacks, coverage, FSI, height) and room rules.
 
 Every value comes from a rule pack the engineer can edit per project. The bundled packs are

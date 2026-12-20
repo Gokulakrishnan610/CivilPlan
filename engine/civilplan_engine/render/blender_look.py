@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Runs INSIDE Blender, imported by blender_scene.py: makes the imported model look like a photograph.
 
 Materials are matched by the names geometry/build3d.py gives them. Textures are projected from three sides

@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+// No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 // CivilPlan desktop shell: a native window around the React UI that also
 // starts and stops the local Python engine (127.0.0.1:8765).
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]

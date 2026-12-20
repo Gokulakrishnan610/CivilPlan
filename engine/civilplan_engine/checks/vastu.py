@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Vastu check (optional): which of the eight directions each room sits in, scored against the
 commonly followed placements. Traditional guidance shown as suggestions, never as errors.
 

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Drawing sheet set as a PDF (A3 landscape), drawn from the building model with PyMuPDF.
 
 Sheets: one plan per floor (walls, doors with swings, windows, stairs, furniture, room names

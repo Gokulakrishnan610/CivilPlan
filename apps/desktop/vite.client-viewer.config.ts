@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+// No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 // Builds the offline viewer for client packages into the engine package
 // (engine/civilplan_engine/render/client_viewer.js), as one self-contained script.
 import { fileURLToPath } from "node:url";

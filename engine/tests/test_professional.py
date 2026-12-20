@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """R5: floors, estimate, building rules, Vastu, IFC, DWG, drawing sheets, versions and options."""
 
 from __future__ import annotations

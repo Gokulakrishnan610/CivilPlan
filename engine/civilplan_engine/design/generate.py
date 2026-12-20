@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Prompt-to-plan: a brief (plot, facing, BHK, floors, Vastu, parking…) → several house layouts.
 
 A constraint search, not a neural net. The room programme is packed into bands running across

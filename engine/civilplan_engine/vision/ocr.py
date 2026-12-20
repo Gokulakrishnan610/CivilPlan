@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Text on the plan: room names, room sizes, dimensions, the scale note.
 
 Engine order: Apple Vision on macOS (built into the OS, on-device, no download),

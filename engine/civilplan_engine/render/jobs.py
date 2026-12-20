@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Render jobs: Blender stills/videos and browser-captured videos.
 
 One worker thread runs heavy jobs one at a time (the 8 GB rule: Blender never runs

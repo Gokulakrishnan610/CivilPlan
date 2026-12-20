@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Runs INSIDE Blender (bpy), started by the job runner:
 
     Blender -b --factory-startup --python blender_scene.py -- spec.json

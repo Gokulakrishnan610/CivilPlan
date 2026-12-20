@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Local engine HTTP API (FastAPI), bound to 127.0.0.1 only.
 
 The desktop app (Tauri) and the dev UI (Vite) both talk to this. Every edit

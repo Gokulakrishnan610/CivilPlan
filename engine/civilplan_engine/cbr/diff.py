@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """What changed between two states of a building (a saved version, or an option).
 
 Element ids survive versions and options, so walls, openings, furniture and stairs are matched

@@ -13,6 +13,7 @@ building model, then edit it, check it, estimate it, render it and walk through 
   <img src="https://img.shields.io/badge/macOS-tested-000000?style=for-the-badge&logo=macos&logoColor=white" alt="macOS" />
   <img src="https://img.shields.io/badge/Windows-supported-0078D6?style=for-the-badge" alt="Windows" />
   <img src="https://img.shields.io/badge/Runs-offline-2E7D32?style=for-the-badge" alt="Runs offline" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary-B71C1C?style=for-the-badge" alt="License: Proprietary" /></a>
 </p>
 
 <p>
@@ -53,6 +54,7 @@ building model, then edit it, check it, estimate it, render it and walk through 
 - [Run it](#-run-it)
 - [Tests](#-tests)
 - [Status and roadmap](#-status-and-roadmap)
+- [License](#-license)
 
 ---
 
@@ -308,6 +310,14 @@ cd engine && uv run python -m civilplan_engine.vision.evaluate
 | R6 | Web app and sync | 🕓 Postponed |
 
 The full design and per-release notes are in [`docs/PRODUCT_BLUEPRINT.md`](docs/PRODUCT_BLUEPRINT.md).
+
+---
+
+## 🔒 License
+
+**Proprietary. Copyright (c) 2026 Gokulakrishnan. All rights reserved.**
+
+This repository is visible for viewing only. It is **not** open source. Without written permission from the owner you may not copy, clone, fork, modify, reverse engineer, re-implement, redistribute or use any part of it, and you may not use it to train or prompt any AI model or agent. See [LICENSE](LICENSE) and [AI_POLICY.md](AI_POLICY.md).
 
 ---
 

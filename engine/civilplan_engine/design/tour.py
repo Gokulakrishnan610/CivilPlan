@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Walkthrough path: the route a visitor takes through the house.
 
 1. Room graph: rooms are nodes, doors and open doorways are edges.

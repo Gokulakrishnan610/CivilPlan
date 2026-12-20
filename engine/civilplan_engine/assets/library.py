@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """CivilPlan core asset pack: parametric furniture built from simple solids.
 
 Why procedural first: it ships with the app (our own CC0 work, no download, no

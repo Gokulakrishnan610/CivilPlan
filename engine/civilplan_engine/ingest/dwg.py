@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """DWG in and out through a converter installed on this computer.
 
 DWG is a closed format. We don't link a DWG library into the app; we call a converter the

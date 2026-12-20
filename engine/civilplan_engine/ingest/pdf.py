@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Vector-PDF adapter (PyMuPDF).
 
 Scanned PDFs (pages that are just images) need the vision pipeline (R4);

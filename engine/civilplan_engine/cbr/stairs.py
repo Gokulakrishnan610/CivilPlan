@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Stair geometry shared by 3D, drawings, estimate and checks.
 
 Two kinds, both described by a footprint (width × length, centred on position, local +y = the

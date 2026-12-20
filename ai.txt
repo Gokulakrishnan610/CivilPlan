@@ -1,0 +1,6 @@
+# CivilPlan is proprietary. All rights reserved. See LICENSE and AI_POLICY.md.
+# No AI training, fine-tuning, indexing, scraping or reproduction is permitted.
+User-Agent: *
+Disallow: /
+DisallowAITraining: /
+Content-Usage: train-ai=n

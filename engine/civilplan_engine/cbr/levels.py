@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Floors (levels).
 
 Most of the engine (rooms, door swings, auto-furnish, tours, 3D) works on one floor plan.

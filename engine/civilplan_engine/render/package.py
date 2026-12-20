@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Offline client package: one zip the engineer can send to a client.
 
   index.html        opens by double-click, no internet: 3D model you can orbit and

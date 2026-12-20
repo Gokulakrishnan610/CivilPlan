@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """IFC (2x3 / 4 / 4.3) → CBR with IfcOpenShell.
 
 Files we wrote carry a "CivilPlan" property set: those values are used as they are.

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Train CivilPlan's plan-reading model: which pixels of a floor plan are wall, door, window or stair.
 
     python train.py            full training; run it again to continue after a stop

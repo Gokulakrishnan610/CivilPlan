@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Ink mask → straight line segments, in the same form the vector-PDF reader produces.
 
 Plans are drawn on two axes, so lines are found with long horizontal and vertical

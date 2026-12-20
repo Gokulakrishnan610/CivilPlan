@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+// No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 // Mirrors engine/civilplan_engine/cbr/models.py (mm, plan y-up).
 
 export type Point = [number, number];

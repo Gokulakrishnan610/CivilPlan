@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Geometry kernel: CBR building → 3D scene (glTF/GLB).
 
 Walls are split into boxes around their openings (solid piers, sill and

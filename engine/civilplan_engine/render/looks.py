@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Gokulakrishnan. All rights reserved. Proprietary and confidential.
+# No copying, reverse engineering, AI training or AI reproduction. See LICENSE and AI_POLICY.md.
 """Free (CC0) skies, textures and plant models from Poly Haven for Blender renders.
 
 Nothing ships with the app: files are fetched once (about 70 MB) into <data>/render-assets, then work
