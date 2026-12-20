@@ -1,0 +1,37 @@
+{
+  "full": {
+    "intro": "This is CivilPlan. It turns a drawing, a photo, or a simple brief into a house you can walk through, check, cost and hand over. All on your own computer, Mac or Windows.",
+    "import": "Start from what you already have. A DXF from AutoCAD, a PDF, a scanned sheet, even a phone photo of a hand sketch. DWG and IFC work too. Nothing is uploaded: everything runs on this computer.",
+    "brief": "Or start from just a brief. Type it the way a client says it: forty by sixty, east facing, three B H K, G plus one, with a pooja room, a study and car parking.",
+    "options": "In a few seconds you get four different plans. Each one keeps to the setbacks for the plot, the room sizes in the National Building Code, daylight in every room, and Vastu, if you want it.",
+    "twostorey": "Two-storey houses come out complete. A compact dog-leg stair lines up on both floors, attached toilets tuck into a corner, and every bedroom gets an outside wall and a window.",
+    "ai": "Then refine it in plain language. Make the kitchen bigger, swap two bedrooms, add a pooja room. You see the change on the plan, with its cost, before anything is saved, and it is one step to undo.",
+    "aiwhy": "Clear commands are read exactly, instantly, and for free. Only loosely worded requests go to an AI model: Claude, when you add a key, or a local model through Ollama that never leaves your computer.",
+    "threed": "Every edit updates the 3D model. Cut it open to see the rooms, or step outside to see the elevation, with sunshades, parapet, plinth and a landscaped plot.",
+    "facades": "Pick an outside look, or let Blender render them all. One background run draws the same view in five styles, side by side, so the client can choose.",
+    "reveal": "Then make it real. The same model, under a real sky, with real textures. In daylight, at golden hour, or at night with the lights on.",
+    "renders": "Every room comes out finished. False ceilings, curtains, furniture, wood and tile. Rendered on your own laptop, in a minute or two, while you keep working.",
+    "walk": "Walk through the house yourself, or record a walkthrough video that visits every room, on every floor.",
+    "drawings": "The drawing set writes itself. Floor plans with dimensions, front, rear and side elevations, a section through the stair, and schedules, on A3, with your title block.",
+    "estimate": "The estimate is measured from the model itself. Brickwork, concrete, plaster, flooring, steel and more, priced with your own rates, and exported to Excel with live formulas.",
+    "checks": "Checks run as you design. Setbacks, coverage, F S I and height for the plot. Room sizes and ventilation from the building code. Stair risers and treads. And an optional Vastu score.",
+    "bim": "It speaks open BIM. Export I F C with walls, rooms, stairs, roof and quantities, that opens in FreeCAD, in Blender with Bonsai, or in Revit. Or send DXF straight to AutoCAD.",
+    "local": "And it all runs offline, on Mac and on Windows. An ordinary eight gigabyte laptop is enough. No upload, no server, no waiting.",
+    "outro": "CivilPlan. From drawing to walkable house."
+  },
+  "highlights": {
+    "intro": "CivilPlan turns a drawing, or a simple brief, into a house you can walk through.",
+    "options": "Type a brief, and get four plans in seconds, within setbacks, building code sizes and Vastu.",
+    "twostorey": "Two storeys, with a compact stair, and a window in every room.",
+    "ai": "Change it in plain language. Preview the cost, then apply.",
+    "threed": "Every edit updates the 3D model, inside and out.",
+    "facades": "Five facade styles, rendered by Blender in one run.",
+    "reveal": "Then make it real: in daylight, at golden hour, or at night.",
+    "renders": "Every room, finished, and rendered on your laptop.",
+    "drawings": "Plans, elevations and a section, drawn for you.",
+    "estimate": "A full estimate, measured from the model.",
+    "checks": "Bylaw, building code and Vastu checks, as you design.",
+    "local": "It runs offline, on Mac and on Windows.",
+    "outro": "CivilPlan. From drawing to walkable house."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "engine",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "CIVILPLAN_HOME=/Users/kirthika/Downloads/CivilPlan/.dev-data",
+        "uv",
+        "run",
+        "--directory",
+        "/Users/kirthika/Downloads/CivilPlan/engine",
+        "civilplan-engine"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--prefix",
+        "/Users/kirthika/Downloads/CivilPlan/apps/desktop"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "engine-video",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "CIVILPLAN_HOME=/Users/kirthika/Downloads/CivilPlan/.video-data",
+        "uv",
+        "run",
+        "--directory",
+        "/Users/kirthika/Downloads/CivilPlan/engine",
+        "civilplan-engine"
+      ],
+      "port": 8765
+    }
+  ]
+}

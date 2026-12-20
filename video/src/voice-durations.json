@@ -1,0 +1,130 @@
+{
+  "full": {
+    "intro": {
+      "file": "voice/full-intro.wav",
+      "seconds": 11.275
+    },
+    "import": {
+      "file": "voice/full-import.wav",
+      "seconds": 15.025
+    },
+    "brief": {
+      "file": "voice/full-brief.wav",
+      "seconds": 11.475
+    },
+    "options": {
+      "file": "voice/full-options.wav",
+      "seconds": 11.55
+    },
+    "twostorey": {
+      "file": "voice/full-twostorey.wav",
+      "seconds": 11.775
+    },
+    "ai": {
+      "file": "voice/full-ai.wav",
+      "seconds": 12.375
+    },
+    "aiwhy": {
+      "file": "voice/full-aiwhy.wav",
+      "seconds": 13.35
+    },
+    "threed": {
+      "file": "voice/full-threed.wav",
+      "seconds": 10.875
+    },
+    "facades": {
+      "file": "voice/full-facades.wav",
+      "seconds": 10.35
+    },
+    "renders": {
+      "file": "voice/full-renders.wav",
+      "seconds": 9.9
+    },
+    "walk": {
+      "file": "voice/full-walk.wav",
+      "seconds": 6.3
+    },
+    "drawings": {
+      "file": "voice/full-drawings.wav",
+      "seconds": 11.2
+    },
+    "estimate": {
+      "file": "voice/full-estimate.wav",
+      "seconds": 11.425
+    },
+    "checks": {
+      "file": "voice/full-checks.wav",
+      "seconds": 13
+    },
+    "bim": {
+      "file": "voice/full-bim.wav",
+      "seconds": 14.55
+    },
+    "local": {
+      "file": "voice/full-local.wav",
+      "seconds": 9.4
+    },
+    "outro": {
+      "file": "voice/full-outro.wav",
+      "seconds": 3.325
+    },
+    "reveal": {
+      "file": "voice/full-reveal.wav",
+      "seconds": 9
+    }
+  },
+  "highlights": {
+    "intro": {
+      "file": "voice/highlights-intro.wav",
+      "seconds": 5.275
+    },
+    "options": {
+      "file": "voice/highlights-options.wav",
+      "seconds": 6.425
+    },
+    "twostorey": {
+      "file": "voice/highlights-twostorey.wav",
+      "seconds": 4.175
+    },
+    "ai": {
+      "file": "voice/highlights-ai.wav",
+      "seconds": 4.075
+    },
+    "threed": {
+      "file": "voice/highlights-threed.wav",
+      "seconds": 4.05
+    },
+    "facades": {
+      "file": "voice/highlights-facades.wav",
+      "seconds": 3.9
+    },
+    "renders": {
+      "file": "voice/highlights-renders.wav",
+      "seconds": 3.425
+    },
+    "drawings": {
+      "file": "voice/highlights-drawings.wav",
+      "seconds": 3.525
+    },
+    "estimate": {
+      "file": "voice/highlights-estimate.wav",
+      "seconds": 2.825
+    },
+    "checks": {
+      "file": "voice/highlights-checks.wav",
+      "seconds": 3.95
+    },
+    "local": {
+      "file": "voice/highlights-local.wav",
+      "seconds": 3.175
+    },
+    "outro": {
+      "file": "voice/highlights-outro.wav",
+      "seconds": 3.325
+    },
+    "reveal": {
+      "file": "voice/highlights-reveal.wav",
+      "seconds": 4.225
+    }
+  }
+}

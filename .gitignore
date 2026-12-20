@@ -1,0 +1,25 @@
+.dev-data/
+.DS_Store
+engine/.venv/
+engine/dist/
+engine/build/
+**/__pycache__/
+.pytest_cache/
+apps/desktop/node_modules/
+apps/desktop/dist/
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+apps/desktop/src-tauri/binaries/
+
+# training (Phase 1)
+training/data/
+training/runs/
+training/.venv/
+training/*.pt
+.video-data/
+.playwright-mcp/
+video/node_modules
+video/out/check/
+training/*.zip
+.claude/settings.local.json
+apps/desktop/tsconfig.tsbuildinfo
